@@ -1,0 +1,38 @@
+<craft-form class="cf-root" data-cf-on-success="message">
+<form class="cf-form" method="post" action="https://forms.example.com/api/00000000-0000-0000-0000-000000001234" data-cf-form>
+<input type="hidden" name="_version" value="1.0.0">
+<div class="cf-trap" data-cf-trap hidden aria-hidden="true" inert>
+<label for="contact_trap">Website URL</label>
+<input type="text" id="contact_trap" name="website" value="" tabindex="-1" autocomplete="off">
+</div>
+<input type="hidden" name="elapsed" value="" data-form-timing data-cf-elapsed>
+<div class="cf-summary" id="contact_summary" data-cf-summary tabindex="-1" role="alert" hidden></div>
+<div class="cf-field cf-field--half" data-cf-field="name">
+<label for="contact_f0">Full Name<span class="cf-required" aria-hidden="true"> *</span></label>
+<input type="text" id="contact_f0" name="name" aria-describedby="contact_f0_error" required maxlength="200" autocomplete="name">
+<p class="cf-error" id="contact_f0_error" data-cf-error hidden></p>
+</div>
+<div class="cf-field cf-field--half" data-cf-field="email">
+<label for="contact_f1">Email Address<span class="cf-required" aria-hidden="true"> *</span></label>
+<input type="email" id="contact_f1" name="email" aria-describedby="contact_f1_error" required maxlength="254" autocomplete="email">
+<p class="cf-error" id="contact_f1_error" data-cf-error hidden></p>
+</div>
+<div class="cf-field cf-field--full" data-cf-field="subject">
+<label for="contact_f2">Subject/Topic<span class="cf-required" aria-hidden="true"> *</span></label>
+<select id="contact_f2" name="subject" aria-describedby="contact_f2_error" required>
+<option value="">Select…</option>
+<option value="General Inquiry">General Inquiry</option>
+<option value="Feedback">Feedback</option>
+<option value="Other">Other</option>
+</select>
+<p class="cf-error" id="contact_f2_error" data-cf-error hidden></p>
+</div>
+<div class="cf-field cf-field--full" data-cf-field="message">
+<label for="contact_f3">Message/Comments<span class="cf-required" aria-hidden="true"> *</span></label>
+<textarea id="contact_f3" name="message" rows="6" aria-describedby="contact_f3_error" required maxlength="10000"></textarea>
+<p class="cf-error" id="contact_f3_error" data-cf-error hidden></p>
+</div>
+<div class="cf-actions"><button type="submit" class="cf-submit" data-cf-submit data-cf-pending-label="Sending…">Send message</button></div>
+</form>
+<div class="cf-success" id="contact_success" data-cf-success tabindex="-1" role="status" hidden>Thank you. Your message has been submitted.</div>
+</craft-form>
