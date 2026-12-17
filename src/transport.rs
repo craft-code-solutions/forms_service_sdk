@@ -59,7 +59,7 @@ impl HttpTransport {
             .redirect(reqwest::redirect::Policy::none())
             .timeout(timeout)
             .no_proxy()
-            .user_agent("forms-service-sdk")
+            .user_agent("craftcode-forms-sdk")
             .build()
             .map_err(|error| TransportError::Other(error.to_string()))?;
         Ok(Self { client, max_body })

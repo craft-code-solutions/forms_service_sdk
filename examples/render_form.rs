@@ -1,6 +1,6 @@
 //! Fetches a form from a service at `FORMS_BASE_URL` and prints how much verified markup came back.
 //! `FORMS_BASE_URL=http://localhost:8080 FORM_TEST_ID=<uuid> cargo run --example render_form`
-use forms_service_sdk::{Config, FormsClient, Mode, PlacementConfig, Uuid};
+use craftcode_forms_sdk::{Config, FormsClient, Mode, PlacementConfig, Uuid};
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {

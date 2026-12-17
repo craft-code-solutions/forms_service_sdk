@@ -1,4 +1,4 @@
-# forms-service-sdk
+# craftcode-forms-sdk
 
 A small Rust client for [Craft Code's forms service](https://forms.craftcode.solutions): a host's
 server asks the service for a form's HTML, checks it, caches it, and puts it in the page it is
@@ -6,15 +6,15 @@ rendering. The crate knows no web framework (use it with axum, sorta-next, or an
 
 ```toml
 [dependencies]
-forms-service-sdk = "0.1"
+craftcode-forms-sdk = "0.1"
 ```
 
-The library is imported as `forms_service_sdk`.
+The library is imported as `craftcode_forms_sdk`.
 
 ## Use
 
 ```rust
-use forms_service_sdk::{Config, FormsClient, Mode, PlacementConfig, Uuid};
+use craftcode_forms_sdk::{Config, FormsClient, Mode, PlacementConfig, Uuid};
 
 # async fn run() -> Result<(), Box<dyn std::error::Error>> {
 let config = Config::new(
